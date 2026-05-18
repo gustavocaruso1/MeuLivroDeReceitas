@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Backend/">
+    <Project Path="src/Backend/MeuLivroDeReceitas.Application/MeuLivroDeReceitas.Application.csproj" Id="d239d40e-3a15-4432-afdc-d3f4fc48aa35" />
+    <Project Path="src/Backend/MeuLivroDeReceitas.Domain/MeuLivroDeReceitas.Domain.csproj" Id="33a3c4e1-3bb2-4b85-a1eb-334367e1743d" />
+    <Project Path="src/Backend/MeuLivroDeReceitas.Infrastructure/MeuLivroDeReceitas.Infrastructure.csproj" Id="27fce816-93d6-4587-971a-26ffb9337652" />
+    <Project Path="src/Backend/MeuLivroDeReceitas.Api/MeuLivroDeReceitas.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="src/Shared/MeuLivroDeReceitas.Communication/MeuLivroDeReceitas.Communication.csproj" Id="0c62d4e3-aa39-4ab7-b012-454af3555a63" />
+    <Project Path="src/Shared/MeuLivroDeReceitas.Exception/MeuLivroDeReceitas.Exception.csproj" Id="64a73f3d-81ae-4a4f-8c93-5ee9229aa48a" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
